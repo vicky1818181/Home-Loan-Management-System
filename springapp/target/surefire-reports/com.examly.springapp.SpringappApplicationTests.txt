@@ -1,0 +1,75 @@
+-------------------------------------------------------------------------------
+Test set: com.examly.springapp.SpringappApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 62, Failures: 17, Errors: 0, Skipped: 0, Time elapsed: 4.55 s <<< FAILURE! - in com.examly.springapp.SpringappApplicationTests
+com.examly.springapp.SpringappApplicationTests.Day10_testAddLoanType  Time elapsed: 0.007 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<201> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testAddLoanType(SpringappApplicationTests.java:682)
+
+com.examly.springapp.SpringappApplicationTests.Day10_testGetAllLoanTypes  Time elapsed: 0.004 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testGetAllLoanTypes(SpringappApplicationTests.java:693)
+
+com.examly.springapp.SpringappApplicationTests.Day10_testUpdateLoanType  Time elapsed: 0.004 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testUpdateLoanType(SpringappApplicationTests.java:708)
+
+com.examly.springapp.SpringappApplicationTests.Day10_testAddLoan  Time elapsed: 0.004 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<201> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testAddLoan(SpringappApplicationTests.java:723)
+
+com.examly.springapp.SpringappApplicationTests.Day10_testGetAllLoans  Time elapsed: 0.003 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testGetAllLoans(SpringappApplicationTests.java:734)
+
+com.examly.springapp.SpringappApplicationTests.Day10_testGetLoanById  Time elapsed: 0.004 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testGetLoanById(SpringappApplicationTests.java:744)
+
+com.examly.springapp.SpringappApplicationTests.Day10_testUpdateLoan  Time elapsed: 0.003 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day10_testUpdateLoan(SpringappApplicationTests.java:758)
+
+com.examly.springapp.SpringappApplicationTests.Day11_testGetLoansByStatus  Time elapsed: 0.004 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day11_testGetLoansByStatus(SpringappApplicationTests.java:770)
+
+com.examly.springapp.SpringappApplicationTests.Day12_testGetCustomerByEmail  Time elapsed: 0.003 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day12_testGetCustomerByEmail(SpringappApplicationTests.java:781)
+
+com.examly.springapp.SpringappApplicationTests.Day12_testGetCustomersByCreditScore  Time elapsed: 0.003 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day12_testGetCustomersByCreditScore(SpringappApplicationTests.java:792)
+
+com.examly.springapp.SpringappApplicationTests.Day12_testGetLoansByStatus_NotFound  Time elapsed: 0.003 s  <<< FAILURE!
+java.lang.AssertionError: Status expected:<204> but was:<404>
+	at com.examly.springapp.SpringappApplicationTests.Day12_testGetLoansByStatus_NotFound(SpringappApplicationTests.java:803)
+
+com.examly.springapp.SpringappApplicationTests.Day12_testGetCustomersByCreditScore_NotFound  Time elapsed: 0.042 s  <<< FAILURE!
+java.lang.AssertionError: Response content expected:<No customers found with credit score >= 900.0> but was:<>
+	at com.examly.springapp.SpringappApplicationTests.Day12_testGetCustomersByCreditScore_NotFound(SpringappApplicationTests.java:814)
+
+com.examly.springapp.SpringappApplicationTests.Day12_testGetCustomerByEmail_NotFound  Time elapsed: 0.007 s  <<< FAILURE!
+java.lang.AssertionError: 
+Response content
+Expected: a string containing "Customer not found with email: notfound@example.com"
+     but: was ""
+	at com.examly.springapp.SpringappApplicationTests.Day12_testGetCustomerByEmail_NotFound(SpringappApplicationTests.java:824)
+
+com.examly.springapp.SpringappApplicationTests.Day13_test_exception_Directory_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day13_test_exception_Directory_Exists(SpringappApplicationTests.java:833)
+
+com.examly.springapp.SpringappApplicationTests.Day13_test_GlobalException_File_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day13_test_GlobalException_File_Exists(SpringappApplicationTests.java:839)
+
+com.examly.springapp.SpringappApplicationTests.Day14_test_configuration_Directory_Exists  Time elapsed: 0.002 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day14_test_configuration_Directory_Exists(SpringappApplicationTests.java:845)
+
+com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists  Time elapsed: 0.002 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <true> but was: <false>
+	at com.examly.springapp.SpringappApplicationTests.Day15_testAOPLogFileExists(SpringappApplicationTests.java:851)
+
